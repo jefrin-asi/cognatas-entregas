@@ -6,7 +6,7 @@
 set -euo pipefail
 cd "$(dirname "$0")"
 CLAVE="${1:-}"; [ -n "$CLAVE" ] || { echo "Falta la clave del paquete:  bash instalar-cognatas.sh <clave>" >&2; exit 1; }
-HUELLA="7c17a2a24027123ff53b702caa73cf89a4021004e4713c502865da046f8c2791"
+HUELLA=a25636a351414703b2b3c2d571d33e4c888af71dca62c18f370b2a3e8fc9dbff
 DIR="$HOME/entrega"
 paso() { printf '\n== %s\n' "$*"; }
 falla() { printf 'ERROR: %s\n' "$*" >&2; exit 1; }
